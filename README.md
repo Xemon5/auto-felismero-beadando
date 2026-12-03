@@ -109,17 +109,3 @@ Minden képhez tartozik egy label (`.txt`) fájl, ami leírja, hogy a bekereteze
 ```
 
 Itt a `2` azt jelenti, hogy az objektum az SUV osztályba tartozik. A következő két szám a középpont x és y koordinátája (a kép szélességéhez, illetve magasságához viszonyítva). Az utolsó kettő szerint az objektum szélessége a kép szélességének 93%-a, a magassága pedig a kép magasságának 87%-a.
-
-## Tanítási eredmények
-
-A tanítás 50 epochig futott, 640 px-es képmérettel, a `yolov8n.pt` alapmodellből. Az utolsó epoch után a validációs halmazon mért értékek:
-
-| Precision | Recall | mAP50 | mAP50-95 |
-|---|---|---|---|
-| 0.81 | 0.99 | 0.995 | 0.953 |
-
-A validációs halmaz csak 5 képből áll, ezért ezek az értékek csak tájékoztató jellegűek. A részletes grafikonok a `runs/detect/train/` mappában vannak:
-
-![Tanítási görbék](runs/detect/train/results.png)
-
-![Konfúziós mátrix](runs/detect/train/confusion_matrix.png)
