@@ -4,8 +4,7 @@
 
 A program egy feltöltött kép alapján megpróbálja felismerni, hogy a három autótípus közül (**SUV**, **sedan**, **sport**) melyikre hasonlít a legjobban. A modell **YOLOv8** (Ultralytics) alapú, az adathalmaz **Roboflow**-ban készült, a felhasználói felület pedig **Streamlit**-tel.
 
-- Dokumentáció: [Dokumentacio_Szabo_Adrian_Csaba.pdf](Dokumentacio_Szabo_Adrian_Csaba.pdf)
-- Bemutató: [output/Autotipus_felismero_bemutato.pptx](output/Autotipus_felismero_bemutato.pptx)
+Részletes leírás: [Dokumentacio_Szabo_Adrian_Csaba.pdf](Dokumentacio_Szabo_Adrian_Csaba.pdf)
 
 ## Mappaszerkezet
 
@@ -18,7 +17,6 @@ A program egy feltöltött kép alapján megpróbálja felismerni, hogy a három
 | `runs/detect/train/` | A tanítás eredménye: a betanított modell (`weights/best.pt`) és a kiértékelő grafikonok |
 | `kepek/` | Tesztképek, a fájlnév jelzi az autó típusát (pl. `suv3.jpg`) |
 | `Dokumentacio_Szabo_Adrian_Csaba.pdf` | A projekt dokumentációja |
-| `output/Autotipus_felismero_bemutato.pptx` | A projekt bemutatója |
 | `beadando.sln`, `beadando.pyproj` | Visual Studio projektfájlok |
 
 ## Használati útmutató
